@@ -1,4 +1,4 @@
-Due to browser rendering's limitations, I need to use a queue for people's requests. So I made this "callback" system via web sockets. This runs independantly per message per everyone on the site at that given time.
+Due to browser rendering's *harsh* limitations, I needed to use a queue for everyone's requests. So I made this "callback" system via web sockets. This runs independently per message, per person on the site at any given time.
 
 ```mermaid
 sequenceDiagram
