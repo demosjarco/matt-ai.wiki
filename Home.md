@@ -1,2 +1,1 @@
--   [Installation Running locally](Installation-Running-locally)
 -   [Overcoming Browser Rendering limitations](Overcoming-Browser-Rendering-limitations)
